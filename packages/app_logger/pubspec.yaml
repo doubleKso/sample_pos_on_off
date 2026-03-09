@@ -1,0 +1,20 @@
+name: app_logger
+description: "Logging package for the app"
+version: 0.0.1
+homepage:
+resolution: workspace
+
+environment:
+  sdk: ^3.11.1
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  connectivity_plus: ^6.1.5
+  equatable: ^2.0.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0

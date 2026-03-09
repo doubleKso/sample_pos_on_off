@@ -1,0 +1,40 @@
+name: pos_flutter_bloc
+description: "Offline-first POS app with Bloc and clean architecture."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.7
+  get_it: ^8.0.3
+  connectivity_plus: ^6.1.5
+  shared_preferences: ^2.5.3
+  intl: ^0.20.2
+  uuid: ^4.5.1
+  google_fonts: ^6.3.1
+  http: ^1.5.0
+  mobile_scanner: ^7.1.1
+  # internal
+  shared_core:
+    path: packages/shared_core
+  app_logger:
+    path: packages/app_logger
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+workspace:
+  - packages/*
